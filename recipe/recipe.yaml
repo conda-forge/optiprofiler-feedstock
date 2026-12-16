@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.0.0"
+  version: "2.1.0"
 
 package:
   name: optiprofiler
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/o/optiprofiler/optiprofiler-${{ version }}.tar.gz
-  sha256: d5c5b13617c9e3345dbff7527034c2f9c042a27fc181f10ede9c0437bf7507db
+  sha256: 9faa9a66ee1fb7307bb772925acaf27d83b92c96a398c9be95b826ff7f18c8e8
 
 build:
   noarch: python
@@ -23,8 +23,8 @@ requirements:
     - setuptools
   run:
     - python >=${{ python_min }}
-    - matplotlib-base >=3.4.0
-    - numpy >=1.17.0
+    - matplotlib-base >=3.5.2
+    - numpy >=1.22.2
     - scipy >=1.10.0
     - pandas >=1.1.0
     - h5py >=3.0.0
