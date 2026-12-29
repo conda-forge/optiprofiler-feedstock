@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.1.0"
+  version: "2.1.1"
 
 package:
   name: optiprofiler
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/o/optiprofiler/optiprofiler-${{ version }}.tar.gz
-  sha256: 9faa9a66ee1fb7307bb772925acaf27d83b92c96a398c9be95b826ff7f18c8e8
+  sha256: b1e285bd9c9d0a9edca8f1a162d6b2ebf915b185a180a000fcf0f46da5f6d27f
 
 build:
   noarch: python
